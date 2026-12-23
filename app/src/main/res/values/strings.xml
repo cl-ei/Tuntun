@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">囤囤</string>
+    <string name="brand_name">囤囤</string>
+    <string name="brand_tagline">Tuntun · 自己的数据自己囤</string>
+    <string name="version_badge">v%1$s</string>
+
+    <string name="tab_home">首页</string>
+    <string name="tab_files">文件</string>
+    <string name="tab_settings">设置</string>
+
+    <string name="home_server_title">NAS 服务器</string>
+    <string name="home_status_idle">还没检测过</string>
+    <string name="home_status_checking">正在连接…</string>
+    <string name="home_status_online">在线 · %1$d ms</string>
+    <string name="home_status_offline">无法连接</string>
+    <string name="home_check_start">检测连接</string>
+    <string name="home_check_checking">正在连接…</string>
+    <string name="home_check_again">重新检测</string>
+    <string name="home_offline_hint">连接失败：%1$s</string>
+    <string name="home_endpoint_note">地址暂时写死在 AppConfig 里，后续可以做成可修改的。</string>
+    <string name="home_upcoming_title">接下来会陆续搬进来</string>
+    <string name="home_feature_files_title">文件浏览</string>
+    <string name="home_feature_files_desc">登录后浏览 NAS 目录，直接预览图片、视频和文本。</string>
+    <string name="home_feature_upload_title">上传与下载</string>
+    <string name="home_feature_upload_desc">把手机里的照片和文件，原样囤回家里。</string>
+    <string name="home_feature_more_title">更多</string>
+    <string name="home_feature_more_desc">回收站、搜索、批量管理……一步一步来。</string>
+    <string name="home_footer">自用客户端 · 不分发 · Tuntun %1$s</string>
+
+    <string name="files_title">文件</string>
+    <string name="files_placeholder_title">文件浏览还在路上</string>
+    <string name="files_placeholder_desc">后端的 /nas/api/list 已经就绪。下一步会在这里接入登录和目录浏览。</string>
+    <string name="files_placeholder_action">先回首页测测连接</string>
+
+    <string name="settings_title">设置</string>
+    <string name="settings_server_title">服务器地址</string>
+    <string name="settings_server_desc">当前版本写死在 AppConfig 里，后续可改成可配置项。</string>
+    <string name="settings_version_title">应用版本</string>
+    <string name="settings_version_value">%1$s（%2$d）</string>
+    <string name="settings_usage_title">适用范围</string>
+    <string name="settings_usage_value">仅自用，不分发</string>
+    <string name="settings_about_title">关于囤囤</string>
+    <string name="settings_about_body">囤囤（Tuntun）是一个只给自己用的 NAS 原生客户端，用来替代体验不太好的 Web 前端。界面用 Kotlin + Jetpack Compose 编写，目标设备是 Galaxy S24（Android 16 / One UI）。</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 一只白色的小储物箱：盖子 + 箱体 + 提手，放在暖琥珀底色上 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 箱盖 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M34.5,36h39a4.5,4.5 0 0 1 4.5,4.5v4a4.5,4.5 0 0 1 -4.5,4.5h-39a4.5,4.5 0 0 1 -4.5,-4.5v-4a4.5,4.5 0 0 1 4.5,-4.5z" />
+    <!-- 箱体（描边） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M40,53h28a7,7 0 0 1 7,7v13a7,7 0 0 1 -7,7h-28a7,7 0 0 1 -7,-7v-13a7,7 0 0 1 7,-7z" />
+    <!-- 提手 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M47.75,63h12.5a2.75,2.75 0 0 1 0,5.5h-12.5a2.75,2.75 0 0 1 0,-5.5z" />
+</vector>

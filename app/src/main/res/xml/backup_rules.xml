@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   自动备份规则。目前应用还没有本地持久化数据，
+   保持为空即可；后续存了登录态再按需 include / exclude。
+-->
+<full-backup-content>
+</full-backup-content>
